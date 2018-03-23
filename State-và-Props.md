@@ -1,0 +1,1 @@
+Phân biệt giữa State và Props
